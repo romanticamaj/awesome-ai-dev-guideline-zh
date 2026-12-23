@@ -1,0 +1,47 @@
+{
+  "schema": "awesome-ai-dev-guideline-zh/guidelines@v1",
+  "updated": "2026-12-23",
+  "summary_language": "zh-TW",
+  "guidelines": [
+    {
+      "id": "jp-digital-agency-ai-driven-development-guidebook",
+      "title": "AI駆動開発実践ガイドブック ― AIを活用した政府情報システム開発の実践的な指針 ―",
+      "title_zh": "AI 驅動開發實踐指南 ― 運用 AI 開發政府資訊系統的實務指引 ―",
+      "title_en": "AI-Driven Development Implementation Guidebook",
+      "document_id": "DS-930",
+      "issuer": "デジタル庁 戦略・組織グループ (Digital Agency, Government of Japan)",
+      "issuer_type": "government",
+      "region": "JP",
+      "published": "2026-12-17",
+      "version": "1.0",
+      "status": "Informative",
+      "language": "ja",
+      "pages": 96,
+      "source_url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
+      "landing_url": "https://www.digital.go.jp/resources/standard_guidelines",
+      "press_release_url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+      "local_copy": "docs/jp-digital-agency/ai-driven-development-guidebook-ds930-v1.0.pdf",
+      "summary_zh": "docs/jp-digital-agency/summary-zh.md",
+      "license_note": "docs/jp-digital-agency/LICENSE-NOTE.md",
+      "license": {
+        "name": "公共データ利用規約（第1.0版） / Public Data License v1.0 (PDL1.0)",
+        "url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+        "terms_url": "https://www.digital.go.jp/copyright-policy",
+        "redistribution": "allowed-with-attribution",
+        "cc_compatible": "CC BY 4.0"
+      },
+      "topics": [
+        "principles-governance",
+        "tools-data-input",
+        "outsourcing-contracts",
+        "ai-usage-logs-incidents",
+        "quality-metrics",
+        "security-agents-mcp",
+        "copyright-oss",
+        "dev-phases-ai-ready",
+        "prompts-agent-config",
+        "checklists"
+      ]
+    }
+  ]
+}
