@@ -10,13 +10,13 @@
 | 版次 | 1.0（2026年12月17日 初版公開） |
 | 原檔 | [ai-driven-development-guidebook-ds930-v1.0.pdf](ai-driven-development-guidebook-ds930-v1.0.pdf)（PDF 共 96 頁，A4，未修改） |
 | 原文 PDF | https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf |
-| 發布頁面 | https://www.digital.go.jp/resources/standard_guidelines |
+| 發布頁面 | [https://www.digital.go.jp/resources/standard_guidelines](https://www.digital.go.jp/resources/standard_guidelines) |
 | 新聞稿 | https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79 |
 | 取得日期 | 2026-12-23 |
 
 ## 出典 · Source citation
 
-> 出典：「AI駆動開発実践ガイドブック」（デジタル庁）（https://www.digital.go.jp/resources/standard_guidelines）（2026年12月23日に利用）
+> 出典：「AI駆動開発実践ガイドブック」（デジタル庁）（[https://www.digital.go.jp/resources/standard_guidelines](https://www.digital.go.jp/resources/standard_guidelines)）（2026年12月23日に利用）
 
 ## 授權 · License of the original
 
@@ -29,7 +29,7 @@
 
 [summary-zh.md](summary-zh.md) 是依原文整理的**非官方繁體中文摘要與翻譯**，由 awesome-ai-dev-guideline-zh 維護者製作，與デジタル庁無關，也不代表其立場。
 
-> 「AI駆動開発実践ガイドブック」（デジタル庁）（https://www.digital.go.jp/resources/standard_guidelines）をもとに、awesome-ai-dev-guideline-zh が繁体字中国語で要約・翻訳して作成（非公式）
+> 「AI駆動開発実践ガイドブック」（デジタル庁）（[https://www.digital.go.jp/resources/standard_guidelines](https://www.digital.go.jp/resources/standard_guidelines)）をもとに、awesome-ai-dev-guideline-zh が繁体字中国語で要約・翻訳して作成（非公式）
 
 ---
 

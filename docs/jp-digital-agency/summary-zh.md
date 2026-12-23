@@ -7,7 +7,7 @@
 > **原文連結**：[PDF](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf)｜[發布新聞稿](https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79)｜[數位社會推進標準指南一覽](https://www.digital.go.jp/resources/standard_guidelines)
 > **本機原檔**：[ai-driven-development-guidebook-ds930-v1.0.pdf](ai-driven-development-guidebook-ds930-v1.0.pdf)
 
-**出典**：「AI駆動開発実践ガイドブック」（デジタル庁）（https://www.digital.go.jp/resources/standard_guidelines）
+**出典**：「AI駆動開発実践ガイドブック」（デジタル庁）（[https://www.digital.go.jp/resources/standard_guidelines](https://www.digital.go.jp/resources/standard_guidelines)）
 
 本摘要是依上述原文整理的**非官方繁體中文摘要與翻譯**，由 awesome-ai-dev-guideline-zh 維護者製作，與日本數位廳無關，也不代表其立場。內容以原文為準；括號內保留日文關鍵用語，方便對照原文。文中頁碼為原文的印刷頁碼。
 
